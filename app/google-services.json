@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "912800445512",
+    "project_id": "idat-prueba",
+    "storage_bucket": "idat-prueba.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:912800445512:android:6ccdb117b098c72c51947d",
+        "android_client_info": {
+          "package_name": "com.example.idat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyChGHc1HbNtsVYBzHhu553glIGYVYdTjKI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
